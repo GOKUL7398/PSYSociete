@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "owHghnV6J1Y=",
+  "success": true,
+  "projectFilePath": "D:\\AA Source\\AuthAPsySociety\\AuthAPsySociety.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\hitec\\.nuget\\packages\\microsoft.aspnetcore.openapi\\9.0.8\\microsoft.aspnetcore.openapi.9.0.8.nupkg.sha512",
+    "C:\\Users\\hitec\\.nuget\\packages\\microsoft.openapi\\1.6.17\\microsoft.openapi.1.6.17.nupkg.sha512",
+    "C:\\Users\\hitec\\.nuget\\packages\\scalar.aspnetcore\\2.9.0\\scalar.aspnetcore.2.9.0.nupkg.sha512"
+  ],
+  "logs": []
+}

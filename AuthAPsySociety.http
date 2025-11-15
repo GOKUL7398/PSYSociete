@@ -1,0 +1,6 @@
+@AuthAPsySociety_HostAddress = http://localhost:5089
+
+GET {{AuthAPsySociety_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
